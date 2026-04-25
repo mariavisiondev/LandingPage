@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+}
+ /* 1. ცხრილის აგება */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 40px auto;
+  background: white;
+}
+
+
+caption {
+  
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+th, td {
+  border: 1px solid #999;
+  padding: 12px;
+  text-align: center;
+}
+
+thead {
+  background-color: #ffffff;
+}
+
+tfoot {
+  background-color: #ffffff;
+  font-weight: bold;
+}
+
+
+/* <!-- მულტიმედია --> */
+
+.section {
+            width: 100%;
+            max-width: 560px;
+        }
+.section-container {
+    display: flex;
+            flex-direction: column;
+            align-items: center; 
+            justify-content: center; 
+            gap: 30px; 
+            padding: 50px;
+            text-align: center;
+  
+}
+
+video, audio, iframe {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+
+
+        /* ფორმის სტრუქტურა */
+
+    
+.form-structure {
+    margin: 50px; 
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 100%;            
+    box-sizing: border-box; 
+}
+
+fieldset {
+    border: 1px solid #aaa;
+    margin-bottom: 15px;
+    padding: 15px;
+}
+
+legend {
+    padding: 0 10px;
+}
+
+input, select, textarea {
+    margin-top: 5px;
+    padding: 6px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+input[type="date"],
+select,
+textarea {
+    width: 150px;
+}
+
+textarea {
+    width: 350px;
+    resize: vertical;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: auto;
+    margin-left: 5px;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #e0e0e0;
+    border: 1px solid #888;
+    padding: 7px 15px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #d0d0d0;
+}

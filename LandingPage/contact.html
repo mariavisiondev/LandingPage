@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Content</title>
+    <link rel="stylesheet" href="content.css">
+</head>
+<body>
+    <!-- 1. ცხრილის აგება -->
+    <table>
+  <caption>Front-end კურსის სტუდენტები</caption>
+
+  <thead>
+    <tr>
+      <th rowspan="2">№</th>
+      <th rowspan="2">სახელი</th>
+      <th colspan="3">შეფასებები</th>
+      <th rowspan="2">საშუალო ქულა</th>
+    </tr>
+    <tr>
+      <th>HTML</th>
+      <th>CSS</th>
+      <th>JavaScript</th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>ნიკა</td>
+      <td>85</td>
+      <td>90</td>
+      <td>88</td>
+      <td>87.6</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>მარიამი</td>
+      <td>92</td>
+      <td>95</td>
+      <td>93</td>
+      <td>93.3</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>გიორგი</td>
+      <td>70</td>
+      <td>75</td>
+      <td>72</td>
+      <td>72.3</td>
+    </tr>
+  </tbody>
+
+  <tfoot>
+    <tr>
+      <td colspan="5">საშუალო ჯგუფის ქულა</td>
+      <td>84.4</td>
+    </tr>
+  </tfoot>
+
+</table>
+
+
+
+<!-- მულტიმედია -->
+ <div class="section-container">
+<section >
+ <h2>🎵 აუდიო</h2>
+
+  <audio controls loop>
+    <source src="./ContentAssets/audio.mp3" type="audio/mpeg">
+  </audio>
+
+
+  <h2> 🎬 ვიდეო</h2>
+
+  <video controls autoplay muted loop width="500" poster="./ContentAssets/preview.jpg">
+    <source src="./ContentAssets/video.mp4" type="video/mp4">
+  </video>
+
+
+  <h2>📺 YouTube ვიდეო</h2>
+
+  <h2>YouTube ვიდეო</h2>
+        <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+            title="YouTube video player" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            allowfullscreen>
+        </iframe>
+</section>
+ </div>
+
+<!-- ფორმის სტრუქტურა -->
+
+<div class="form-structure">
+    <h2>რეგისტრაციის ფორმა</h2>
+
+<form action="/submit" method="post">
+
+    <!-- პირადი ინფორმაცია -->
+    <fieldset>
+         <legend>პირადი ინფორმაცია</legend>
+      <label for="firstname">სახელი:</label>
+<input type="text" id="firstname" name="firstname" placeholder="შეიყვანეთ სახელი">
+<br>
+
+<label for="email">ელ-ფოსტა:</label>
+<input type="email" id="email" name="email" placeholder="example@mail.com">
+<br>
+
+<label for="password">პაროლი:</label>
+<input type="password" id="password" name="password">
+<br>
+
+<label for="age">ასაკი:</label>
+<input type="number" id="age" name="age">
+<br>
+
+<label for="birthdate">დაბადების თარიღი:</label>
+<input type="date" id="birthdate" name="birthdate">
+    </fieldset>
+
+    <br>
+
+    <!-- სქესი -->
+    <fieldset>
+        <legend>სქესი</legend>
+        <input type="radio" name="gender" value="male" required> მამაკაცი
+        <input type="radio" name="gender" value="female"> ქალი
+    </fieldset>
+
+    <br>
+
+    <!-- ინტერესები -->
+    <fieldset>
+        <legend>ინტერესები</legend>
+        <input type="checkbox" name="skills" value="html"> HTML
+        <input type="checkbox" name="skills" value="css"> CSS
+        <input type="checkbox" name="skills" value="js"> JavaScript
+    </fieldset>
+
+    <br>
+
+    <!-- კურსები -->
+    <fieldset>
+        <legend>აირიეთ კურსი</legend>
+       <label for="course">ქვეყანა:</label>
+<select id="course" name="course" required>
+    <option value="">--აირჩიეთ--</option>
+    <option value=" HTML"> HTML</option>
+    <option value="CSS">CSS</option>
+    <option value="JavaScript">JavaScript</option>
+</select>
+    </fieldset>
+
+    <br>
+
+    <!-- დამატებითი ინფორმაცია -->
+    <fieldset>
+        <legend>დამატებითი ინფორმაცია</legend>
+        შეტყობინება:<br>
+        <textarea name="message" rows="4" cols="40"
+                  placeholder="დაწერეთ ტექსტი..."></textarea><br><br>
+
+        ატვირთეთ ფაილი:
+        <input type="file" name="photo">
+    </fieldset>
+
+    <br>
+
+    <!-- წესები -->
+    <input type="checkbox" required> ვეთანხმები წესებს
+    <br><br>
+
+    <!-- ღილაკები -->
+    <input type="submit" value="გაგზავნა">
+    <input type="reset" value="გასუფთავება">
+
+</form>
+</div>
+ 
+
+</body>
+</html>
